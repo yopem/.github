@@ -1,1 +1,1 @@
- Yandi Open-source Projects for Every Mind
+Building open-source software.
